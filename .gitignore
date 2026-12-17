@@ -1,0 +1,21 @@
+# 住客的位置、偏好和私人聊天入口
+*.ini
+*.ini.new
+.env
+.env.*
+
+# 构建产物与本地检查输出
+*.exe
+*.pdb
+*.zip
+*.backup
+*.tmp
+checks/*.png
+checks/*.gif
+bin/
+obj/
+node_modules/
+.vs/
+*.user
+Thumbs.db
+Desktop.ini
